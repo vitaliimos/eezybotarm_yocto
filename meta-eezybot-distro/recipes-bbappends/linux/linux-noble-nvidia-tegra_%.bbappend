@@ -11,4 +11,7 @@
 # enabled in that config.
 FILESEXTRAPATHS:prepend := "${THISDIR}:"
 
-SRC_URI += "file://kprobes.cfg"
+SRC_URI += " \
+    file://kprobes.cfg \
+    file://pca9685.cfg \
+"

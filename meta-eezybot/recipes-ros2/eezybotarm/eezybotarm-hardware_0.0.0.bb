@@ -1,6 +1,6 @@
-SUMMARY = "EezyBotArm ros2_control hardware interface (PCA9685 I2C)"
-DESCRIPTION = "ros2_control SystemInterface hardware plugin driving the PCA9685 servo \
-controller over I2C (/dev/i2c-7, address 0x60) for the EezyBotArm."
+SUMMARY = "EezyBotArm ros2_control hardware interface (Linux PWM sysfs)"
+DESCRIPTION = "ros2_control SystemInterface hardware plugin driving PCA9685 servo \
+channels via the Linux kernel PWM sysfs interface (/sys/class/pwm) configured via Device Tree."
 HOMEPAGE = "https://github.com/vitaliimos/eeazybot_ros"
 SECTION = "devel"
 

@@ -1,0 +1,22 @@
+/dts-v1/;
+/plugin/;
+
+/ {
+    overlay-name = "EezyBot PCA9685 PWM Controller";
+    compatible = "nvidia,p3768-0000+p3767-0005-super", "nvidia,p3768-0000+p3767-0005", "nvidia,tegra234";
+
+    fragment@0 {
+        target-path = "/bus@0/i2c@c250000";
+        __overlay__ {
+            #address-cells = <1>;
+            #size-cells = <0>;
+
+            pca9685: pwm@60 {
+                compatible = "nxp,pca9685-pwm";
+                reg = <0x60>;
+                #pwm-cells = <2>;
+                status = "okay";
+            };
+        };
+    };
+};
