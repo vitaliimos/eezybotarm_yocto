@@ -9,7 +9,7 @@ machine: jetson-orin-nano-devkit-nvme
 repos:
   bitbake:
     url: "https://github.com/openembedded/bitbake"
-    tag: "yocto-6.0.3"
+    tag: "yocto-6.1"
     layers: {}
 
   openembedded-core:
