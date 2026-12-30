@@ -46,7 +46,7 @@ RDEPENDS:${PN} += " \
     tegra-nvfancontrol \
     tegra-libraries-cuda \
     cuda-cudart \
-    tensorrt-core \
+    tensorrt \
     tensorrt-trtexec \
     python3-tensorrt \
     cube-detection-model \
@@ -64,4 +64,3 @@ RDEPENDS:${PN} += " \
     l4t-usb-device-mode \
     compressed-image-transport \
 "
-

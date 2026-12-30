@@ -25,6 +25,7 @@ repos:
       meta-oe:
       meta-python:
       meta-networking:
+      meta-multimedia:
 
   meta-tegra:
     url: "https://github.com/OE4T/meta-tegra"
