@@ -16,10 +16,6 @@ Targets:
   dev, development    Build eezybot-image-dev (headless dev image with Python/dev tooling)
   shell               Launch an interactive shell in the build environment
 
-Environment variables:
-  KAS_SSH_DIR         Directory containing SSH configuration/deploy keys
-                      (default: ~/.config/kas-ssh)
-
 Examples:
   $(basename "$0") prod
   $(basename "$0") dev
@@ -64,16 +60,8 @@ if ! command -v kas-container &>/dev/null; then
     exit 1
 fi
 
-SSH_DIR="${KAS_SSH_DIR:-$HOME/.config/kas-ssh}"
-KAS_ARGS=()
-
-if [ -d "$SSH_DIR" ]; then
-    KAS_ARGS+=(--ssh-dir "$SSH_DIR")
-fi
-
-if [ -n "${SSH_AUTH_SOCK:-}" ]; then
-    KAS_ARGS+=(--ssh-agent)
-fi
-
 cd "$SCRIPT_DIR"
-exec kas-container "${KAS_ARGS[@]}" "$CMD" "$CONFIG" "$@"
+if [ -f "kas/local.yml" ]; then
+    CONFIG="${CONFIG}:kas/local.yml"
+fi
+exec kas-container "$CMD" "$CONFIG" "$@"

@@ -1,6 +1,6 @@
 SUMMARY = "EezyBot core runtime: ROS 2 (Jazzy) + EezyBotArm service + networking"
 DESCRIPTION = "Packagegroup shared by all EezyBot images. Installs the ROS 2 (Jazzy) \
-runtime and the EezyBotArm application (built from the private eeazybot_ros Git \
+runtime and the EezyBotArm application (built from the eeazybot_ros Git \
 repository) which is auto-started at boot via its eezybotarm.service unit. Also \
 installs the Jetson Orin Nano devkit NIC drivers (Realtek RTL8168 Ethernet, Realtek \
 RTL8822CE Wi-Fi) that are otherwise only weakly recommended by meta-tegra and can be \

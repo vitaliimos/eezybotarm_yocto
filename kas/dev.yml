@@ -1,4 +1,4 @@
-# EezyBot dev image: production + headless desktop reachable over VNC.
+# EezyBot dev image: production + CLI/debugging tools and NiceGUI web dashboard.
 #
 #   kas-container build kas/base.yml:kas/dev.yml
 

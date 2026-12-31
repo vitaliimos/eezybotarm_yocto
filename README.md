@@ -34,6 +34,20 @@ This is reproducible — all sources and layers are pinned via `kas/base.yml`
 (optionally freeze dependencies with `kas lock kas/base.yml` to add commit-hash locks).
 Network access is required on the first build (source fetching).
 
+### Local build overrides (`kas/local.yml`)
+
+To tune host-specific settings (such as limiting parallelism to avoid OOM on
+heavy C++/CUDA/ROS 2 builds) without modifying tracked files, copy the sample
+overlay to the gitignored `kas/local.yml`:
+
+```sh
+cp kas/local.yml.sample kas/local.yml
+```
+
+`build.sh` automatically appends `kas/local.yml` when present. It can also be
+used to redirect `DL_DIR`, `SSTATE_DIR`, or `TMPDIR` (see
+[Cache / reusability](#cache--reusability)).
+
 ## Working with the images
 
 ### Credentials

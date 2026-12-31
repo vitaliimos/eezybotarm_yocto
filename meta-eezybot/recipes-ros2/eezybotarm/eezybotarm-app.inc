@@ -1,6 +1,6 @@
 # Build-time source definition for the EezyBotArm ROS 2 packages.
 
-EEZYBOT_ROS_APP_GIT_URI ?= "git://git@github.com/vitaliimos/eeazybot_ros.git;protocol=ssh;branch=main;lfs=1"
+EEZYBOT_ROS_APP_GIT_URI ?= "git://github.com/vitaliimos/eeazybot_ros.git;protocol=https;branch=main;lfs=1"
 EEZYBOT_ROS_APP_GIT_REV ?= "e6424689e00a182e65ed5646cee11bd0268f16e0"
 
 EEZYBOT_ROS_APP_PKG ?= "${ROS_BPN}"

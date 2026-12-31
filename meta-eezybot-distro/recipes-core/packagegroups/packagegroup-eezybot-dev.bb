@@ -37,18 +37,12 @@ RDEPENDS:${PN} += " \
     strace \
     tcpdump \
     sudo \
-    v4l-utils \
     htop \
 "
 
 # ROS 2 CLI debugging extensions
 RDEPENDS:${PN} += " \
     ros2controlcli \
-"
-
-# TensorRT CLI builder for compiling .engine models over SSH
-RDEPENDS:${PN} += " \
-    tensorrt-trtexec \
 "
 
 # ONNX runtime for dev image

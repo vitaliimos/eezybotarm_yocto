@@ -14,8 +14,9 @@ SRC_URI += "\
 # already-stripped, so no separate -dbg data is produced for them.
 INSANE_SKIP:${PN} += "already-stripped"
 
-# moveit_py_utils is built with a so-name, so the non -dev package ends up with a
-# libmoveit_py_utils.so symlink.
+# Upstream meta-ros2-jazzy sets FILES:${PN}-dev += "${libdir}/libmoveit_py_utils.so"
+# (/usr/lib), missing the ROS prefix (/opt/ros/jazzy/lib), so the non -dev package
+# still ships /opt/ros/jazzy/lib/libmoveit_py_utils.so.
 inherit ros_insane_dev_so
 
 do_install:append() {

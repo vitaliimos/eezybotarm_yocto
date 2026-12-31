@@ -57,19 +57,6 @@ bblayers_conf_header:
 local_conf_header:
   standard: |
     CONF_VERSION = "2"
-    ROS_DISTRO = "jazzy"
-    ACCEPT_FSL_EULA = "1"
-    NVIDIA_DEV_LICENSE = "1"
-
-    # The EezyBotArm sources come from the private vitaliimos/eeazybot_ros repo
-    # fetched over SSH. bitbake's fetch task runs with a temporary HOME, so
-    # host-key verification is relaxed to accept-new. The key itself comes from
-    # the ssh-agent forwarded via `kas-container --ssh-agent` (or the deploy key
-    # directory with `--ssh-dir`).
-    export GIT_SSH_COMMAND = "ssh -o StrictHostKeyChecking=accept-new"
-
-    BB_NUMBER_THREADS ?= "4"
-    PARALLEL_MAKE ?= "-j 4"
 
     # Automatically remove workdir after recipe build to save disk space
     INHERIT += "rm_work"

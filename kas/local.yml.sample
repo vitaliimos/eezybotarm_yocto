@@ -1,0 +1,17 @@
+# Copy this file to kas/local.yml (gitignored) to override host-specific settings.
+# build.sh automatically appends kas/local.yml when present.
+
+header:
+  version: 14
+
+local_conf_header:
+  local: |
+    # Limit parallelism to prevent OOM on heavy C++/CUDA/ROS 2 builds
+    # (up to BB_NUMBER_THREADS * PARALLEL_MAKE compiler processes can run at once).
+    BB_NUMBER_THREADS = "4"
+    PARALLEL_MAKE = "-j 4"
+
+    # Optional: redirect build caches to a shared directory
+    # DL_DIR = "/path/to/downloads"
+    # SSTATE_DIR = "/path/to/sstate-cache"
+    # TMPDIR = "/path/to/tmp"

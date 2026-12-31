@@ -1,4 +1,4 @@
-# EezyBot production image: minimal, ROS2 runtime + stub app.
+# EezyBot production image: minimal headless console with ROS 2 (Jazzy) and EezyBotArm.
 #
 #   kas-container build kas/base.yml:kas/production.yml
 
